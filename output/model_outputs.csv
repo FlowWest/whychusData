@@ -398,3 +398,10 @@ run_date,forecast_date,lead_days,dadm_m0,pred_change_C,pred_7dadm_C,note,cp_flow
 2026-12-22,2026-12-27,5,2.88,-1.43,1.44,NA,camp_polk,camp_polk,api
 2026-12-22,2026-12-28,6,2.88,-1.76,1.12,NA,camp_polk,camp_polk,api
 2026-12-22,2026-12-29,7,2.88,-2.34,0.54,NA,camp_polk,camp_polk,api
+2026-12-23,2026-12-24,1,2.74,-0.33,2.41,NA,camp_polk,camp_polk,api
+2026-12-23,2026-12-25,2,2.74,-0.47,2.26,NA,camp_polk,camp_polk,api
+2026-12-23,2026-12-26,3,2.74,-0.87,1.86,NA,camp_polk,camp_polk,api
+2026-12-23,2026-12-27,4,2.74,-1.19,1.54,NA,camp_polk,camp_polk,api
+2026-12-23,2026-12-28,5,2.74,-1.67,1.06,NA,camp_polk,camp_polk,api
+2026-12-23,2026-12-29,6,2.74,-1.85,0.88,NA,camp_polk,camp_polk,api
+2026-12-23,2026-12-30,7,2.74,-2.39,0.34,NA,camp_polk,camp_polk,api
